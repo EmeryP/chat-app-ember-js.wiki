@@ -1,3 +1,13 @@
+Overview:
+
+
+## Points of interest
+* [How sentiment analysis works](https://github.com/thisandagain/sentiment#how-it-works)
+
+
+## Size
+* 154.1 MB compared to my React/Socket IO chat app with a total combined size of 221MB
+
 A quick overview of the core technologies used in this app:
 
 * [Ember.js](https://www.emberjs.com/): a productive frontend framework built for ambitious web developers.
